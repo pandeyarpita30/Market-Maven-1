@@ -1,0 +1,41 @@
+SIGRO
+Problem: Emerging-market D2C beauty and fashion brands across India and Southeast Asia face highly
+volatile, micro-trend-driven demand that shifts within 5–10 days, driven by vernacular social platforms like
+Reels, TikTok, Moj, ShareChat, and WhatsApp communities. Existing tools from AWS, Google, and
+legacy analytics firms depend on Western demand cycles, stable patterns, and clean historical datasets,
+which do not translate to fragmented EM environments where sales data is delayed, incomplete, and
+heavily influenced by informal commerce channels such as WhatsApp catalogs and Telegram groups.
+These structural gaps cause forecast errors exceeding 35–50%, along with 20–40% stockouts, 15–25%
+overstocking, and 20–30% revenue loss, leaving brands without any effective way to anticipate
+hyper-local demand fluctuations.
+Solution: Sigro provides a vernacular social-signal forecasting engine purpose-built for emerging
+markets. It captures real-time multimodal signals from regional social platforms and informal channels,
+combines them with cultural and seasonal cues, and uses sparse-data models tailored for brands with
+limited or irregular sales histories. Attribute-based clustering and contextual human inputs strengthen
+interpretation in weak-data environments. A dedicated spike-prediction module offers early SKU-level
+alerts, short-horizon festival and disruption scenarios, and actionable reorder guidance, all delivered
+through explainable outputs with clear confidence scores. Integrations via lightweight browser plugins,
+POS systems, and Shopify/Dukaan connectors create a defensible seller-side data moat. By predicting
+trend-driven demand 7–14 days in advance, Sigro enables a 20–30% reduction in stockouts, a 15–25%
+decrease in overstocking, and a 10–20% improvement in working-capital efficiency. The system
+addresses the exact failure modes that conventional models miss in emerging markets.
+Market: Social commerce is projected to reach $2.1 trillion globally by 2030, India’s D2C GMV is growing
+at roughly 35% CAGR, and Southeast Asia’s ecommerce market expands at about 18% annually.
+Forecasting inefficiencies in emerging markets creates more than $200B in annual losses. The TAM for
+EM forecasting and demand analytics is approximately $3B; the SAM covering India/SEA’s D2C and
+modern retail brands is around $550M; and the initial SOM, focused on beauty and fashion brands on
+Shopify, Dukaan, Meesho, and Shopee, is $45–60M.
+Competitive Landscape: Global tools rely on structured historical datasets and slow cycle detection,
+while panel-based systems like Nielsen/GfK fail to capture real-time vernacular activity. Local analytics
+players remain descriptive rather than predictive. No current competitor integrates real-time vernacular
+signals, informal commerce behavior, and micro-trend spike prediction, creating a clear data moat.
+Customer Validation: Insights from 42 interviews with D2C founders, CPG distributors, cross-border
+sellers, supply-chain managers, and social-commerce agencies confirm that social signals lead sales by
+5–7 days, trend tracking is still manual via WhatsApp groups and intuition, micro-trends last only 5–10
+days, and 20–30% of working capital is tied up in unsold inventory. Customers reported a willingness to
+pay $200–300 per month for a system that accurately anticipates short-horizon demand spikes.
+Team and Use of Funds: Arpita Pandey (MBA Candidate, UC Berkeley Haas) and Ayushman Mathur
+(Associate Director, Analytics & Applied AI, LatentView). The $5,000 will support website development,
+participation in Bay Area AI and retail-tech conferences for early customer development and outreach,
+and essential AI tooling costs, including Claude subscriptions, to accelerate model prototyping and
+experimentation.
